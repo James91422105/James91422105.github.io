@@ -1,0 +1,319 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans TC', 'Microsoft JhengHei', sans-serif;
+    line-height: 1.8;
+    color: #333;
+    background: #fff;
+    transition: background 0.3s, color 0.3s;
+}
+
+body.dark {
+    background: #1a1a2e;
+    color: #e0e0e0;
+}
+
+header {
+    position: fixed;
+    top: 0;
+    width: 100%;
+    background: rgba(255,255,255,0.95);
+    backdrop-filter: blur(8px);
+    box-shadow: 0 2px 20px rgba(0,0,0,0.08);
+    z-index: 1000;
+    transition: background 0.3s;
+}
+
+body.dark header {
+    background: rgba(26,26,46,0.95);
+    box-shadow: 0 2px 20px rgba(0,0,0,0.3);
+}
+
+nav {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    height: 64px;
+}
+
+.logo {
+    font-size: 1.3rem;
+    font-weight: 700;
+    background: linear-gradient(135deg, #e74c3c, #f39c12);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+}
+
+.nav-links {
+    list-style: none;
+    display: flex;
+    gap: 28px;
+    align-items: center;
+}
+
+.nav-links a {
+    text-decoration: none;
+    color: #555;
+    font-weight: 500;
+    font-size: 0.95rem;
+    transition: color 0.2s;
+}
+
+.nav-links a:hover {
+    color: #e74c3c;
+}
+
+body.dark .nav-links a {
+    color: #aaa;
+}
+
+body.dark .nav-links a:hover {
+    color: #f39c12;
+}
+
+.toggle-btn {
+    cursor: pointer;
+    font-size: 1.3rem;
+    user-select: none;
+}
+
+.name-banner {
+    background: linear-gradient(135deg, #e74c3c, #f39c12);
+    color: #fff;
+    text-align: center;
+    padding: 14px 0;
+    font-size: 1.1rem;
+    font-weight: 600;
+    letter-spacing: 3px;
+    position: relative;
+    z-index: 999;
+    margin-top: 64px;
+}
+
+body.dark .name-banner {
+    background: linear-gradient(135deg, #c0392b, #e67e22);
+}
+
+.hero {
+    height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    background: linear-gradient(135deg, #1a1a2e 0%, #16213e 50%, #0f3460 100%);
+    color: #fff;
+    position: relative;
+    overflow: hidden;
+}
+
+.hero::before {
+    content: '';
+    position: absolute;
+    inset: 0;
+    background:
+        radial-gradient(circle at 20% 50%, rgba(231,76,60,0.15) 0%, transparent 50%),
+        radial-gradient(circle at 80% 50%, rgba(243,156,18,0.1) 0%, transparent 50%);
+}
+
+.hero-content {
+    position: relative;
+    z-index: 1;
+    animation: fadeInUp 1s ease;
+}
+
+.hero-content h1 {
+    font-size: 4rem;
+    font-weight: 800;
+    margin-bottom: 16px;
+    letter-spacing: 4px;
+}
+
+.hero-content p {
+    font-size: 1.2rem;
+    opacity: 0.8;
+    letter-spacing: 2px;
+}
+
+@keyframes fadeInUp {
+    from { opacity: 0; transform: translateY(40px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+.container {
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+.attraction {
+    padding: 100px 0;
+}
+
+.attraction.alt-bg {
+    background: #f9f9f9;
+}
+
+body.dark .attraction.alt-bg {
+    background: #16213e;
+}
+
+.attraction-header {
+    text-align: center;
+    margin-bottom: 40px;
+}
+
+.attraction-header h2 {
+    font-size: 2.4rem;
+    font-weight: 700;
+    margin-bottom: 8px;
+}
+
+.attraction-header .subtitle {
+    font-size: 1rem;
+    color: #888;
+    letter-spacing: 1px;
+}
+
+.detail-link {
+    display: inline-block;
+    margin-top: 16px;
+    padding: 8px 24px;
+    background: linear-gradient(135deg, #e74c3c, #f39c12);
+    color: #fff;
+    text-decoration: none;
+    border-radius: 25px;
+    font-size: 0.95rem;
+    font-weight: 500;
+    letter-spacing: 1px;
+    transition: opacity 0.2s, transform 0.2s;
+}
+
+.detail-link:hover {
+    opacity: 0.9;
+    transform: translateY(-2px);
+}
+
+body.dark .detail-link {
+    color: #fff;
+}
+
+body.dark .attraction-header .subtitle {
+    color: #999;
+}
+
+.attraction-img {
+    width: 100%;
+    height: 400px;
+    border-radius: 16px;
+    background-size: cover;
+    background-position: center;
+    margin-bottom: 48px;
+    box-shadow: 0 8px 30px rgba(0,0,0,0.12);
+    transition: transform 0.3s;
+}
+
+.attraction-img:hover {
+    transform: scale(1.01);
+}
+
+.content-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 28px;
+}
+
+.card {
+    background: #fff;
+    padding: 32px;
+    border-radius: 14px;
+    box-shadow: 0 4px 20px rgba(0,0,0,0.06);
+    transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 8px 30px rgba(0,0,0,0.1);
+}
+
+body.dark .card {
+    background: #1a1a2e;
+    box-shadow: 0 4px 20px rgba(0,0,0,0.2);
+}
+
+.card h3 {
+    font-size: 1.2rem;
+    margin-bottom: 14px;
+    padding-bottom: 10px;
+    border-bottom: 3px solid #e74c3c;
+    display: inline-block;
+}
+
+body.dark .card h3 {
+    border-bottom-color: #f39c12;
+}
+
+.card p {
+    font-size: 0.95rem;
+    color: #555;
+    line-height: 1.9;
+}
+
+body.dark .card p {
+    color: #bbb;
+}
+
+.transport-list {
+    list-style: none;
+}
+
+.transport-list li {
+    padding: 8px 0;
+    font-size: 0.92rem;
+    color: #555;
+    border-bottom: 1px solid #eee;
+}
+
+.transport-list li:last-child {
+    border-bottom: none;
+}
+
+body.dark .transport-list li {
+    color: #bbb;
+    border-bottom-color: #333;
+}
+
+.transport-list strong {
+    color: #e74c3c;
+}
+
+body.dark .transport-list strong {
+    color: #f39c12;
+}
+
+footer {
+    background: #1a1a2e;
+    color: #aaa;
+    text-align: center;
+    padding: 40px 0;
+    font-size: 0.9rem;
+    letter-spacing: 1px;
+}
+
+@media (max-width: 768px) {
+    .hero-content h1 { font-size: 2.5rem; }
+    .hero-content p { font-size: 1rem; }
+    .attraction-header h2 { font-size: 1.8rem; }
+    .content-grid { grid-template-columns: 1fr; }
+    .attraction-img { height: 250px; }
+    .card { padding: 24px; }
+    .nav-links { gap: 16px; }
+    .nav-links a { font-size: 0.85rem; }
+}

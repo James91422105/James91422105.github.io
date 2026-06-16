@@ -1,0 +1,316 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>愛河 - 高雄經典景點</title>
+    <link rel="stylesheet" href="../style.css">
+    <style>
+        .sub-hero {
+            height: 60vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+            background: linear-gradient(135deg, #1a1a2e 0%, #16213e 50%, #0f3460 100%);
+            color: #fff;
+            position: relative;
+            overflow: hidden;
+        }
+        .sub-hero::before {
+            content: '';
+            position: absolute;
+            inset: 0;
+            background: radial-gradient(circle at 30% 40%, rgba(231,76,60,0.2) 0%, transparent 50%);
+        }
+        .sub-hero-content {
+            position: relative;
+            z-index: 1;
+            animation: fadeInUp 1s ease;
+        }
+        .sub-hero-content h1 {
+            font-size: 3.5rem;
+            font-weight: 800;
+            margin-bottom: 12px;
+            letter-spacing: 4px;
+        }
+        .sub-hero-content p {
+            font-size: 1.1rem;
+            opacity: 0.8;
+            letter-spacing: 2px;
+        }
+        .back-link {
+            display: inline-block;
+            margin-top: 24px;
+            color: #f39c12;
+            text-decoration: none;
+            font-size: 1rem;
+            letter-spacing: 1px;
+            transition: color 0.2s;
+        }
+        .back-link:hover {
+            color: #e74c3c;
+        }
+        .section-block {
+            padding: 80px 0;
+        }
+        .section-block.alt-bg {
+            background: #f9f9f9;
+        }
+        body.dark .section-block.alt-bg {
+            background: #16213e;
+        }
+        .section-block h2 {
+            font-size: 2rem;
+            margin-bottom: 32px;
+            text-align: center;
+            position: relative;
+        }
+        .section-block h2::after {
+            content: '';
+            display: block;
+            width: 60px;
+            height: 4px;
+            background: linear-gradient(135deg, #e74c3c, #f39c12);
+            margin: 12px auto 0;
+            border-radius: 2px;
+        }
+        .two-col {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 40px;
+            align-items: center;
+        }
+        .two-col img {
+            width: 100%;
+            border-radius: 14px;
+            box-shadow: 0 8px 30px rgba(0,0,0,0.12);
+        }
+        .info-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr 1fr;
+            gap: 24px;
+        }
+        .info-card {
+            background: #fff;
+            padding: 28px;
+            border-radius: 14px;
+            box-shadow: 0 4px 20px rgba(0,0,0,0.06);
+            text-align: center;
+        }
+        body.dark .info-card {
+            background: #1a1a2e;
+        }
+        .info-card .icon {
+            font-size: 2.5rem;
+            margin-bottom: 12px;
+        }
+        .info-card h3 {
+            font-size: 1.1rem;
+            margin-bottom: 10px;
+        }
+        .info-card p {
+            font-size: 0.9rem;
+            color: #888;
+        }
+        body.dark .info-card p {
+            color: #aaa;
+        }
+        .river-timeline {
+            list-style: none;
+            padding: 0;
+        }
+        .river-timeline li {
+            padding: 16px 0 16px 24px;
+            border-left: 3px solid #e74c3c;
+            margin-bottom: 8px;
+            position: relative;
+        }
+        .river-timeline li::before {
+            content: '';
+            position: absolute;
+            left: -9px;
+            top: 22px;
+            width: 15px;
+            height: 15px;
+            background: #e74c3c;
+            border-radius: 50%;
+        }
+        body.dark .river-timeline li {
+            border-left-color: #f39c12;
+        }
+        body.dark .river-timeline li::before {
+            background: #f39c12;
+        }
+        .river-timeline li .year {
+            font-weight: 700;
+            color: #e74c3c;
+            margin-right: 12px;
+        }
+        body.dark .river-timeline li .year {
+            color: #f39c12;
+        }
+        .event-list {
+            list-style: none;
+            padding: 0;
+        }
+        .event-list li {
+            padding: 14px 0;
+            border-bottom: 1px solid #eee;
+            display: flex;
+            gap: 12px;
+            align-items: flex-start;
+        }
+        .event-list li:last-child {
+            border-bottom: none;
+        }
+        body.dark .event-list li {
+            border-bottom-color: #333;
+        }
+        .event-list .event-name {
+            font-weight: 700;
+            color: #e74c3c;
+            min-width: 100px;
+        }
+        body.dark .event-list .event-name {
+            color: #f39c12;
+        }
+        @media (max-width: 768px) {
+            .sub-hero-content h1 { font-size: 2.2rem; }
+            .two-col { grid-template-columns: 1fr; }
+            .info-grid { grid-template-columns: 1fr; }
+            .sub-hero { height: 50vh; }
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <nav>
+            <div class="logo">高雄經典景點</div>
+            <ul class="nav-links">
+                <li><a href="../index.html">回首頁</a></li>
+                <li><a href="../index.html#tower">85大樓</a></li>
+                <li><a href="../index.html#lotus">龍虎塔</a></li>
+                <li><a href="../index.html#river">愛河</a></li>
+                <li><a href="../index.html#reflection">學習心得</a></li>
+                <li class="toggle-btn" id="themeToggle">🌙</li>
+            </ul>
+        </nav>
+    </header>
+
+    <section class="sub-hero">
+        <div class="sub-hero-content">
+            <h1>愛河</h1>
+            <p>高雄的母親之河 · 城市水岸文化新典範</p>
+            <a href="../index.html" class="back-link">← 返回首頁</a>
+        </div>
+    </section>
+
+    <section class="section-block">
+        <div class="container">
+            <h2>河畔簡介</h2>
+            <div class="two-col">
+                <div>
+                    <p>愛河全長約12公里，發源於高雄市仁武區，流經三民、前金、鹽埕、鼓山等區，最後於高雄港出海。河道在市中心段最為寬闊，兩岸綠樹成蔭，設有完整的自行車道與人行步道。</p>
+                    <p>愛河主流與支流串聯了高雄多個重要文化場域，包括高雄市立歷史博物館、音樂館、電影館等。從昔日嚴重污染的「臭水溝」成功轉型為觀光休憩景點，愛河見證了高雄從重工業城市走向永續發展的決心。</p>
+                </div>
+                <img src="../image/p003.png" alt="愛河">
+            </div>
+        </div>
+    </section>
+
+    <section class="section-block alt-bg">
+        <div class="container">
+            <h2>整治歷程</h2>
+            <ul class="river-timeline">
+                <li><span class="year">1960年代</span>工業廢水與家庭污水大量排入，愛河污染日益嚴重</li>
+                <li><span class="year">1970年代</span>污染達到高峰，愛河被稱為「臭水溝」，生態嚴重破壞</li>
+                <li><span class="year">1990年代</span>高雄市政府啟動愛河整治計畫，投入巨額經費淨化水質</li>
+                <li><span class="year">2001年</span>愛河之心「愛河步道」與「河畔咖啡」正式啟用，轉型觀光</li>
+                <li><span class="year">2000年代</span>愛河燈會成為台灣元宵節最具代表性的活動之一</li>
+                <li><span class="year">2010年代</span>愛河之心景觀橋完工，獲得多項國際設計獎項</li>
+                <li><span class="year">2020年迄今</span>水質穩定改善，生態逐步恢復，成為城市水岸典範</li>
+            </ul>
+        </div>
+    </section>
+
+    <section class="section-block">
+        <div class="container">
+            <h2>旅遊資訊</h2>
+            <div class="info-grid">
+                <div class="info-card">
+                    <div class="icon">🕐</div>
+                    <h3>建議參觀時間</h3>
+                    <p>傍晚至夜間最佳，可欣賞夕陽與夜景燈光秀，建議2-3小時。</p>
+                </div>
+                <div class="info-card">
+                    <div class="icon">🚢</div>
+                    <h3>愛之船</h3>
+                    <p>於真愛碼頭或國賓站搭乘，夜航航程約20分鐘，浪漫滿分。</p>
+                </div>
+                <div class="info-card">
+                    <div class="icon">📷</div>
+                    <h3>拍照推薦</h3>
+                    <p>愛河之心橋上、河畔步道、電影館前廣場、真愛碼頭。</p>
+                </div>
+                <div class="info-card">
+                    <div class="icon">🍜</div>
+                    <h3>周邊美食</h3>
+                    <p>鹽埕區小吃、駁二文創餐廳、河畔咖啡廳。</p>
+                </div>
+                <div class="info-card">
+                    <div class="icon">🚲</div>
+                    <h3>自行車道</h3>
+                    <p>兩岸設有完善自行車道，YouBike站點密集，騎車遊河最愜意。</p>
+                </div>
+                <div class="info-card">
+                    <div class="icon">🎭</div>
+                    <h3>藝文活動</h3>
+                    <p>高雄電影節、聖誕節活動、街頭藝人表演全年不間斷。</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="section-block alt-bg">
+        <div class="container">
+            <h2>年度活動</h2>
+            <ul class="event-list">
+                <li><span class="event-name">元宵燈會</span>每年農曆正月，愛河畔萬燈齊放，是台灣最盛大的燈會之一</li>
+                <li><span class="event-name">高雄電影節</span>每年10-11月，於電影館與周邊場域放映國內外精彩影片</li>
+                <li><span class="event-name">聖誕節活動</span>12月愛河畔聖誕樹與燈飾，營造濃厚節慶氛圍</li>
+                <li><span class="event-name">七夕情人節</span>愛河畔情人節活動，愛之船特別航班與河畔音樂會</li>
+                <li><span class="event-name">端午龍舟賽</span>愛河龍舟競賽，傳統與現代結合的年度盛事</li>
+                <li><span class="event-name">跨年晚會</span>愛河畔跨年活動，煙火與音樂迎接新的一年</li>
+            </ul>
+        </div>
+    </section>
+
+    <section class="section-block">
+        <div class="container">
+            <h2>附近順遊景點</h2>
+            <div class="two-col">
+                <div>
+                    <ul class="transport-list">
+                        <li><strong>駁二藝術特區：</strong>步行5分鐘，台灣最具規模的文創園區</li>
+                        <li><strong>高雄市立歷史博物館：</strong>步行3分鐘，了解高雄歷史的首選</li>
+                        <li><strong>高雄流行音樂中心：</strong>步行8分鐘，最新音樂文化地標</li>
+                        <li><strong>鹽埕老街：</strong>步行10分鐘，高雄經典美食與老字號聚集地</li>
+                        <li><strong>真愛碼頭：</strong>愛河出海口，搭乘渡輪前往旗津</li>
+                        <li><strong>大港橋：</strong>全台首座水平旋轉橋，串聯駁二與棧庫群</li>
+                    </ul>
+                </div>
+                <img src="../image/p003.png" alt="愛河周邊">
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="container">
+            <p>探索高雄 · 台灣南部最美麗的港都城市</p>
+        </div>
+    </footer>
+
+    <script src="../script.js"></script>
+</body>
+</html>

@@ -1,0 +1,277 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>高雄85大樓 - 高雄經典景點</title>
+    <link rel="stylesheet" href="../style.css">
+    <style>
+        .sub-hero {
+            height: 60vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+            background: linear-gradient(135deg, #1a1a2e 0%, #16213e 50%, #0f3460 100%);
+            color: #fff;
+            position: relative;
+            overflow: hidden;
+        }
+        .sub-hero::before {
+            content: '';
+            position: absolute;
+            inset: 0;
+            background: radial-gradient(circle at 30% 40%, rgba(231,76,60,0.2) 0%, transparent 50%);
+        }
+        .sub-hero-content {
+            position: relative;
+            z-index: 1;
+            animation: fadeInUp 1s ease;
+        }
+        .sub-hero-content h1 {
+            font-size: 3.5rem;
+            font-weight: 800;
+            margin-bottom: 12px;
+            letter-spacing: 4px;
+        }
+        .sub-hero-content p {
+            font-size: 1.1rem;
+            opacity: 0.8;
+            letter-spacing: 2px;
+        }
+        .back-link {
+            display: inline-block;
+            margin-top: 24px;
+            color: #f39c12;
+            text-decoration: none;
+            font-size: 1rem;
+            letter-spacing: 1px;
+            transition: color 0.2s;
+        }
+        .back-link:hover {
+            color: #e74c3c;
+        }
+        .section-block {
+            padding: 80px 0;
+        }
+        .section-block.alt-bg {
+            background: #f9f9f9;
+        }
+        body.dark .section-block.alt-bg {
+            background: #16213e;
+        }
+        .section-block h2 {
+            font-size: 2rem;
+            margin-bottom: 32px;
+            text-align: center;
+            position: relative;
+        }
+        .section-block h2::after {
+            content: '';
+            display: block;
+            width: 60px;
+            height: 4px;
+            background: linear-gradient(135deg, #e74c3c, #f39c12);
+            margin: 12px auto 0;
+            border-radius: 2px;
+        }
+        .two-col {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 40px;
+            align-items: center;
+        }
+        .two-col img {
+            width: 100%;
+            border-radius: 14px;
+            box-shadow: 0 8px 30px rgba(0,0,0,0.12);
+        }
+        .info-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr 1fr;
+            gap: 24px;
+        }
+        .info-card {
+            background: #fff;
+            padding: 28px;
+            border-radius: 14px;
+            box-shadow: 0 4px 20px rgba(0,0,0,0.06);
+            text-align: center;
+        }
+        body.dark .info-card {
+            background: #1a1a2e;
+        }
+        .info-card .icon {
+            font-size: 2.5rem;
+            margin-bottom: 12px;
+        }
+        .info-card h3 {
+            font-size: 1.1rem;
+            margin-bottom: 10px;
+        }
+        .info-card p {
+            font-size: 0.9rem;
+            color: #888;
+        }
+        body.dark .info-card p {
+            color: #aaa;
+        }
+        .timeline {
+            list-style: none;
+            padding: 0;
+        }
+        .timeline li {
+            padding: 16px 0 16px 24px;
+            border-left: 3px solid #e74c3c;
+            margin-bottom: 8px;
+            position: relative;
+        }
+        .timeline li::before {
+            content: '';
+            position: absolute;
+            left: -9px;
+            top: 22px;
+            width: 15px;
+            height: 15px;
+            background: #e74c3c;
+            border-radius: 50%;
+        }
+        body.dark .timeline li {
+            border-left-color: #f39c12;
+        }
+        body.dark .timeline li::before {
+            background: #f39c12;
+        }
+        .timeline li .year {
+            font-weight: 700;
+            color: #e74c3c;
+            margin-right: 12px;
+        }
+        body.dark .timeline li .year {
+            color: #f39c12;
+        }
+        @media (max-width: 768px) {
+            .sub-hero-content h1 { font-size: 2.2rem; }
+            .two-col { grid-template-columns: 1fr; }
+            .info-grid { grid-template-columns: 1fr; }
+            .sub-hero { height: 50vh; }
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <nav>
+            <div class="logo">高雄經典景點</div>
+            <ul class="nav-links">
+                <li><a href="../index.html">回首頁</a></li>
+                <li><a href="../index.html#tower">85大樓</a></li>
+                <li><a href="../index.html#lotus">龍虎塔</a></li>
+                <li><a href="../index.html#river">愛河</a></li>
+                <li><a href="../index.html#reflection">學習心得</a></li>
+                <li class="toggle-btn" id="themeToggle">🌙</li>
+            </ul>
+        </nav>
+    </header>
+
+    <section class="sub-hero">
+        <div class="sub-hero-content">
+            <h1>高雄85大樓</h1>
+            <p>曾經的台灣第一高樓 · 港都天際線地標</p>
+            <a href="../index.html" class="back-link">← 返回首頁</a>
+        </div>
+    </section>
+
+    <section class="section-block">
+        <div class="container">
+            <h2>大樓簡介</h2>
+            <div class="two-col">
+                <div>
+                    <p>高雄85大樓（原名高雄東帝士85大樓）於1997年落成，樓高378公尺（含天線），地上85層、地下5層，曾是台灣第一高樓，僅次於台北101。由李祖原建築師事務所設計，其建築靈感源自「高」字，象徵高雄不斷向上攀升的企圖心。</p>
+                    <p>大樓在1990年代台灣經濟起飛時期興建，見證了高雄從工業城市轉型為現代化都市的歷程。至今仍是高雄最具代表性的摩天大樓，也是台灣最具指標性的建築之一。</p>
+                </div>
+                <img src="../image/p001.png" alt="高雄85大樓">
+            </div>
+        </div>
+    </section>
+
+    <section class="section-block alt-bg">
+        <div class="container">
+            <h2>發展歷程</h2>
+            <ul class="timeline">
+                <li><span class="year">1990年</span>東帝士集團宣布興建計畫，選定高雄市苓雅區作為基地</li>
+                <li><span class="year">1994年</span>正式動工，由李祖原建築師事務所設計，採用鋼骨結構</li>
+                <li><span class="year">1997年</span>完工落成，成為當時台灣第一高樓，開啟高雄天際線新頁</li>
+                <li><span class="year">1998年</span>高雄金典酒店正式進駐，成為南台灣最高飯店</li>
+                <li><span class="year">2000年代</span>大樓燈光秀成為高雄夜景代表，跨年煙火吸引大量遊客</li>
+                <li><span class="year">2010年代</span>隨著高雄城市轉型，85大樓成為影視熱門取景地</li>
+                <li><span class="year">2020年迄今</span>持續作為高雄地標，見證港都的繁榮與發展</li>
+            </ul>
+        </div>
+    </section>
+
+    <section class="section-block">
+        <div class="container">
+            <h2>旅遊資訊</h2>
+            <div class="info-grid">
+                <div class="info-card">
+                    <div class="icon">🕐</div>
+                    <h3>建議參觀時間</h3>
+                    <p>日落前1小時前往觀景層，可同時欣賞日景與夜景。建議停留1-2小時。</p>
+                </div>
+                <div class="info-card">
+                    <div class="icon">🚇</div>
+                    <h3>交通方式</h3>
+                    <p>捷運紅線「三多商圈站」1號出口，步行5-8分鐘即可抵達。</p>
+                </div>
+                <div class="info-card">
+                    <div class="icon">📷</div>
+                    <h3>拍照推薦</h3>
+                    <p>大樓前方廣場、74樓觀景層、周邊三多商圈天橋都是絕佳取景點。</p>
+                </div>
+                <div class="info-card">
+                    <div class="icon">🍜</div>
+                    <h3>周邊美食</h3>
+                    <p>三多商圈內有眾多美食選擇，包含在地小吃、國際連鎖餐廳與文青咖啡廳。</p>
+                </div>
+                <div class="info-card">
+                    <div class="icon">🏨</div>
+                    <h3>住宿推薦</h3>
+                    <p>高雄金典酒店（大樓內）、君鴻國際酒店、晶英酒店等皆在周邊。</p>
+                </div>
+                <div class="info-card">
+                    <div class="icon">🎫</div>
+                    <h3>觀景層資訊</h3>
+                    <p>74樓觀景層需購票入場，建議事先查詢官方網站確認開放時間。</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="section-block alt-bg">
+        <div class="container">
+            <h2>附近順遊景點</h2>
+            <div class="two-col">
+                <div>
+                    <ul class="transport-list">
+                        <li><strong>高雄展覽館：</strong>步行約5分鐘，現代化會展場館</li>
+                        <li><strong>三多商圈：</strong>步行3分鐘，百貨公司與商家林立</li>
+                        <li><strong>光榮碼頭：</strong>步行10分鐘，水岸休憩空間</li>
+                        <li><strong>高雄市立圖書館總館：</strong>步行約8分鐘，建築本身即為景點</li>
+                        <li><strong>MLD台鋁生活商場：</strong>步行約12分鐘，文創與美食匯集</li>
+                        <li><strong>高雄流行音樂中心：</strong>步行約15分鐘，最新音樂文化地標</li>
+                    </ul>
+                </div>
+                <img src="../image/p001.png" alt="85大樓周邊">
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="container">
+            <p>探索高雄 · 台灣南部最美麗的港都城市</p>
+        </div>
+    </footer>
+
+    <script src="../script.js"></script>
+</body>
+</html>

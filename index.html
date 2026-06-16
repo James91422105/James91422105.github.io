@@ -1,160 +1,171 @@
 <!DOCTYPE html>
-<html lang="zh-Hant">
+<html lang="zh-TW">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>高雄世貿展覽館簡介</title>
-
-    <style>
-        body {
-            font-family: "Microsoft JhengHei", sans-serif;
-            margin: 0;
-            padding: 0;
-            background-color: #f5f7fa;
-            color: #333;
-            line-height: 1.8;
-        }
-
-        header {
-            background: linear-gradient(135deg, #0077b6, #0096c7);
-            color: white;
-            text-align: center;
-            padding: 50px 20px;
-        }
-
-        header h1 {
-            margin: 0;
-            font-size: 42px;
-        }
-
-        header p {
-            font-size: 18px;
-            margin-top: 10px;
-        }
-
-        .container {
-            width: 90%;
-            max-width: 1100px;
-            margin: auto;
-            padding: 40px 0;
-        }
-
-        .section {
-            margin-bottom: 50px;
-        }
-
-        .section h2 {
-            color: #0077b6;
-            border-left: 6px solid #0077b6;
-            padding-left: 12px;
-            margin-bottom: 20px;
-        }
-
-        .image-box {
-            text-align: center;
-            margin: 25px 0;
-        }
-
-        .image-box img {
-            width: 100%;
-            max-width: 900px;
-            border-radius: 12px;
-            box-shadow: 0 4px 15px rgba(0,0,0,0.2);
-        }
-
-        ul {
-            padding-left: 25px;
-        }
-
-        footer {
-            background-color: #023e8a;
-            color: white;
-            text-align: center;
-            padding: 20px;
-            margin-top: 40px;
-        }
-
-        .highlight {
-            background-color: white;
-            padding: 25px;
-            border-radius: 12px;
-            box-shadow: 0 2px 10px rgba(0,0,0,0.08);
-        }
-    </style>
+    <title>高雄經典景點</title>
+    <link rel="stylesheet" href="style.css">
 </head>
-
 <body>
-
     <header>
-        <h1>高雄世貿展覽館</h1>
-        <p>南台灣重要的國際展覽與商務交流中心</p>
+        <nav>
+            <div class="logo">高雄經典景點</div>
+            <ul class="nav-links">
+                <li><a href="#tower">85大樓</a></li>
+                <li><a href="#lotus">龍虎塔</a></li>
+                <li><a href="#river">愛河</a></li>
+                <li><a href="#reflection">學習心得</a></li>
+                <li class="toggle-btn" id="themeToggle">🌙</li>
+            </ul>
+        </nav>
     </header>
 
-    <div class="container">
+    <section class="name-banner">
+        <div class="container">
+            <p>建築一甲 91422105 韓懷仁</p>
+        </div>
+    </section>
 
-        <section class="section">
-            <div class="image-box">
-                <img src="https://www.travelking.com.tw/tourguide/kaohsiung/scenery104667.html" alt="高雄展覽館">
+    <section class="hero">
+        <div class="hero-content">
+            <h1>探索高雄</h1>
+            <p>台灣南部的港都明珠，融合現代與傳統的迷人城市</p>
+        </div>
+    </section>
+
+    <section id="tower" class="attraction">
+        <div class="container">
+            <div class="attraction-header">
+                <h2>高雄85大樓</h2>
+                <p class="subtitle">曾經的台灣第一高樓 · 港都天際線地標</p>
+                <a href="attractions/tower.html" class="detail-link">完整介紹 →</a>
             </div>
-        </section>
-
-        <section class="section highlight">
-            <h2>場館簡介</h2>
-            <p>
-                高雄世貿展覽館（Kaohsiung Exhibition Center）位於高雄亞洲新灣區，
-                鄰近高雄港與捷運三多商圈站，是南台灣重要的大型展覽與國際會議場地。
-                展館結合現代化建築設計與海港景觀，具備完善的展覽、會議與商務活動功能。
-            </p>
-
-            <p>
-                展館內部空間寬敞，可舉辦國際展覽、演唱會、商務論壇、
-                產品發表會及大型活動，每年吸引大量國內外參觀人潮。
-            </p>
-        </section>
-
-        <section class="section highlight">
-            <h2>場館特色</h2>
-
-            <ul>
-                <li>擁有大型無柱式展覽空間</li>
-                <li>鄰近高雄港與亞洲新灣區景點</li>
-                <li>交通便利，捷運與輕軌皆可到達</li>
-                <li>具備國際級會議與展覽設備</li>
-                <li>適合大型商展、活動與演唱會舉辦</li>
-            </ul>
-        </section>
-
-        <section class="section">
-            <div class="image-box">
-                <img src="https://upload.wikimedia.org/wikipedia/commons/e/e6/Kaohsiung_Exhibition_Center_Interior.jpg" alt="高雄展覽館內部">
+            <div class="attraction-img" style="background-image: url('image/p001.png');"></div>
+            <div class="content-grid">
+                <div class="card">
+                    <h3>歷史沿革</h3>
+                    <p>高雄85大樓（原名高雄東帝士85大樓）於1997年落成，樓高378公尺（含天線），地上85層、地下5層，曾是台灣第一高樓，僅次於台北101。由李祖原建築師事務所設計，其建築靈感源自「高」字，象徵高雄不斷向上攀升的企圖心。大樓在1990年代台灣經濟起飛時期興建，見證了高雄從工業城市轉型為現代化都市的歷程。</p>
+                </div>
+                <div class="card">
+                    <h3>地理環境</h3>
+                    <p>位於高雄市苓雅區自強三路，地處高雄市中心精華地帶，緊鄰三多商圈與高雄展覽館。大樓坐擁得天獨厚的地理位置，東臨中山路、西接成功路，北眺壽山、南望高雄港，從74樓以上的觀景層可360度俯瞰整個高雄市區、壽山、旗津半島與台灣海峽，視野極佳。</p>
+                </div>
+                <div class="card">
+                    <h3>人文特色</h3>
+                    <p>85大樓不僅是商業辦公大樓，內部設有高雄金典酒店（位於37至85樓），是南台灣頂級飯店代表。大樓外觀夜晚的燈光秀成為高雄夜景的重要元素，每年跨年煙火更是高雄市的指標性活動。此外，大樓也是許多電影與電視劇的取景地，包括《痞子英雄》等知名影視作品，深植於台灣流行文化之中。</p>
+                </div>
+                <div class="card">
+                    <h3>交通動線</h3>
+                    <ul class="transport-list">
+                        <li><strong>捷運：</strong>搭乘高雄捷運紅線至「三多商圈站」1號出口，步行約5-8分鐘即可抵達</li>
+                        <li><strong>輕軌：</strong>搭乘高雄環狀輕軌至「高雄展覽館站」，步行約5分鐘</li>
+                        <li><strong>公車：</strong>可搭乘70、83、100、紅16、紅18等多條公車路線至「自強三路口」或「三多四路口」站</li>
+                        <li><strong>自行開車：</strong>國道1號中正交流道下，沿中正一路直行至自強三路右轉</li>
+                        <li><strong>自行車：</strong>YouBike站點「三多自強路口」可租借</li>
+                    </ul>
+                </div>
             </div>
-        </section>
+        </div>
+    </section>
 
-        <section class="section highlight">
-            <h2>交通資訊</h2>
+    <section id="lotus" class="attraction alt-bg">
+        <div class="container">
+            <div class="attraction-header">
+                <h2>蓮池潭 · 龍虎塔</h2>
+                <p class="subtitle">左營舊城區的宗教聖地 · 台灣最具特色的佛塔建築</p>
+                <a href="attractions/lotus.html" class="detail-link">完整介紹 →</a>
+            </div>
+            <div class="attraction-img" style="background-image: url('image/p002.png');"></div>
+            <div class="content-grid">
+                <div class="card">
+                    <h3>歷史沿革</h3>
+                    <p>蓮池潭舊稱「蓮花潭」，是高雄市左營區最大的湖泊，面積約42公頃。龍虎塔建於1976年，由當時的左營區長發動興建，塔高七層。蓮池潭周邊寺廟林立，包括春秋閣、啟明堂、孔廟、北極亭等，形成一個龐大的宗教聚落。龍虎塔的設計融合了中國傳統風水與佛教文化，是台灣戰後重要的宗教建築代表。</p>
+                </div>
+                <div class="card">
+                    <h3>地理環境</h3>
+                    <p>蓮池潭位於高雄市左營區，北臨半屏山，東接高雄市區，西靠左營舊城。潭水引自後勁溪，蓄水面積廣闊。龍虎塔矗立於潭中的兩座獨立小島上，以九曲橋與岸邊相連。周邊地勢平坦，視野開闊，半屏山的山影與潭水相映成趣，形成「山在水中、水在山中」的獨特地景。</p>
+                </div>
+                <div class="card">
+                    <h3>人文特色</h3>
+                    <p>龍虎塔的特殊之處在於其「入龍喉、出虎口」的宗教儀式——遊客需從龍口進入、虎口走出，象徵驅災避邪、逢凶化吉。塔內壁畫描繪了佛教因果故事與二十四孝圖，極具教育意義。每年農曆過年與中秋節期間，蓮池潭皆有大型燈會與水上活動，是高雄重要的節慶場域。附近更有高雄物產館與左營特色小吃，如餛飩湯、牛肉麵等。</p>
+                </div>
+                <div class="card">
+                    <h3>交通動線</h3>
+                    <ul class="transport-list">
+                        <li><strong>捷運：</strong>搭乘高雄捷運紅線至「左營站」或「生態園區站」，轉乘公車或步行約15分鐘</li>
+                        <li><strong>台鐵：</strong>至「左營（舊城）站」，下車後步行約10分鐘</li>
+                        <li><strong>高鐵：</strong>至「左營站」，轉乘捷運至左營站或轉乘市公車</li>
+                        <li><strong>公車：</strong>搭乘紅35、紅51、301、8021等路線至「蓮池潭」或「左營高中」站</li>
+                        <li><strong>自行開車：</strong>國道10號左營端下，沿翠華路直行即可抵達</li>
+                        <li><strong>自行車：</strong>蓮池潭環潭步道設有YouBike站點</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
 
-            <p>
-                📍 地址：高雄市前鎮區成功二路39號
-            </p>
+    <section id="river" class="attraction">
+        <div class="container">
+            <div class="attraction-header">
+                <h2>愛河</h2>
+                <p class="subtitle">高雄的母親之河 · 城市水岸文化新典範</p>
+                <a href="attractions/river.html" class="detail-link">完整介紹 →</a>
+            </div>
+            <div class="attraction-img" style="background-image: url('image/p003.png');"></div>
+            <div class="content-grid">
+                <div class="card">
+                    <h3>歷史沿革</h3>
+                    <p>愛河原名「高雄川」，日治時期曾稱「高雄運河」。1960年代由於工業廢水與家庭污水大量排入，愛河一度成為污染嚴重的「臭水溝」。1990年代以後，高雄市政府投入大量經費進行污水處理與河川整治工程，逐步恢復水質與生態。2001年，愛河之心的「愛河步道」與「河畔咖啡」正式啟用，從此愛河轉型為觀光休憩景點，見證了高雄從重工業城市走向永續發展的決心。</p>
+                </div>
+                <div class="card">
+                    <h3>地理環境</h3>
+                    <p>愛河全長約12公里，發源於高雄市仁武區，流經三民、前金、鹽埕、鼓山等區，最後於高雄港出海。河道在市中心段最為寬闊，兩岸綠樹成蔭，設有完整的自行車道與人行步道。愛河的主流與支流串聯了高雄多個重要文化場域，包括高雄市立歷史博物館、音樂館、電影館等。</p>
+                </div>
+                <div class="card">
+                    <h3>人文特色</h3>
+                    <p>愛河是高雄最浪漫的城市地標，名稱本身就充滿了詩意。河畔的愛之船（貢多拉船）為遊客提供浪漫的水上之旅，每年七夕與元宵節的燈會活動吸引數十萬遊客。愛河也是高雄藝文活動的核心舞台——高雄電影節、愛河畔的街頭藝人表演、以及每年12月的「高雄聖誕節」活動都在此舉行。周邊的駁二藝術特區更將文創與水岸生活完美結合。</p>
+                </div>
+                <div class="card">
+                    <h3>交通動線</h3>
+                    <ul class="transport-list">
+                        <li><strong>捷運：</strong>搭乘高雄捷運橘線至「市議會站」（舊址）或「鹽埕埔站」，步行約5分鐘可抵達河畔</li>
+                        <li><strong>輕軌：</strong>搭乘高雄環狀輕軌至「真愛碼頭站」或「駁二大義站」，直接抵達愛河畔</li>
+                        <li><strong>公車：</strong>搭乘0南、0北、25、33、60、76、77、紅20等多條路線</li>
+                        <li><strong>自行開車：</strong>國道1號高雄交流道下，沿中正一路直行至河東路/河西路</li>
+                        <li><strong>自行車：</strong>愛河兩岸設有完善的自行車道，YouBike站點密集</li>
+                        <li><strong>愛之船：</strong>可於真愛碼頭或國賓站搭乘愛之船遊河</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
 
-            <p>
-                🚇 捷運：紅線「三多商圈站」步行約10分鐘
-            </p>
-
-            <p>
-                🚈 輕軌：高雄展覽館站
-            </p>
-
-            <p>
-                🚗 開車：周邊設有停車場，交通便利
-            </p>
-        </section>
-
-    </div>
+    <section id="reflection" class="attraction alt-bg">
+        <div class="container">
+            <div class="attraction-header">
+                <h2>學習心得</h2>
+                <p class="subtitle">從文字編排到音樂創作 · 前沿數位工具的全方位掌握</p>
+                <a href="attractions/reflection.html" class="detail-link">完整心得 →</a>
+            </div>
+            <div class="content-grid">
+                <div class="card">
+                    <h3>課程收穫</h3>
+                    <p>參與這門課程讓我成功掌握了多項前沿 AI 軟體的運用技巧，從基礎的文字編排、視覺圖片生成到創新的音樂應用，皆能融會貫通。</p>
+                </div>
+                <div class="card">
+                    <h3>工具拓展</h3>
+                    <p>課程更拓寬了我的工具箱。首次接觸 Obsidian、GitHub 和 OpenCode 等專業工具，讓我體驗到高效數位協作與知識結構化的魅力。這些工具精準解決了過往工作流程中的痛點，在未來的職場實務中，我將靈活運用這些技能，優化工作專案並創造更高的工作價值。</p>
+                </div>
+            </div>
+        </div>
+    </section>
 
     <footer>
-        © 2026 高雄世貿展覽館介紹頁面
+        <div class="container">
+            <p>探索高雄 · 台灣南部最美麗的港都城市</p>
+        </div>
     </footer>
 
+    <script src="script.js"></script>
 </body>
 </html>

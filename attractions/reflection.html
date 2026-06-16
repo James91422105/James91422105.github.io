@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>學習心得 - 高雄經典景點</title>
+    <link rel="stylesheet" href="../style.css">
+    <style>
+        .sub-hero {
+            height: 60vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+            background: linear-gradient(135deg, #1a1a2e 0%, #16213e 50%, #0f3460 100%);
+            color: #fff;
+            position: relative;
+            overflow: hidden;
+        }
+        .sub-hero::before {
+            content: '';
+            position: absolute;
+            inset: 0;
+            background: radial-gradient(circle at 30% 40%, rgba(231,76,60,0.2) 0%, transparent 50%);
+        }
+        .sub-hero-content {
+            position: relative;
+            z-index: 1;
+            animation: fadeInUp 1s ease;
+        }
+        .sub-hero-content h1 {
+            font-size: 3.5rem;
+            font-weight: 800;
+            margin-bottom: 12px;
+            letter-spacing: 4px;
+        }
+        .sub-hero-content p {
+            font-size: 1.1rem;
+            opacity: 0.8;
+            letter-spacing: 2px;
+        }
+        .back-link {
+            display: inline-block;
+            margin-top: 24px;
+            color: #f39c12;
+            text-decoration: none;
+            font-size: 1rem;
+            letter-spacing: 1px;
+            transition: color 0.2s;
+        }
+        .back-link:hover {
+            color: #e74c3c;
+        }
+        .section-block {
+            padding: 80px 0;
+        }
+        .section-block.alt-bg {
+            background: #f9f9f9;
+        }
+        body.dark .section-block.alt-bg {
+            background: #16213e;
+        }
+        .section-block h2 {
+            font-size: 2rem;
+            margin-bottom: 32px;
+            text-align: center;
+            position: relative;
+        }
+        .section-block h2::after {
+            content: '';
+            display: block;
+            width: 60px;
+            height: 4px;
+            background: linear-gradient(135deg, #e74c3c, #f39c12);
+            margin: 12px auto 0;
+            border-radius: 2px;
+        }
+        .reflection-content {
+            max-width: 800px;
+            margin: 0 auto;
+        }
+        .reflection-content p {
+            font-size: 1.1rem;
+            line-height: 2;
+            margin-bottom: 24px;
+        }
+        .tool-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr 1fr;
+            gap: 24px;
+            margin-top: 40px;
+        }
+        .tool-card {
+            background: #fff;
+            padding: 28px;
+            border-radius: 14px;
+            box-shadow: 0 4px 20px rgba(0,0,0,0.06);
+            text-align: center;
+            transition: transform 0.2s;
+        }
+        .tool-card:hover {
+            transform: translateY(-4px);
+        }
+        body.dark .tool-card {
+            background: #1a1a2e;
+        }
+        .tool-card .icon {
+            font-size: 2.8rem;
+            margin-bottom: 12px;
+        }
+        .tool-card h3 {
+            font-size: 1.1rem;
+            margin-bottom: 8px;
+            border-bottom: none;
+        }
+        .tool-card p {
+            font-size: 0.9rem;
+            color: #888;
+            line-height: 1.7;
+        }
+        body.dark .tool-card p {
+            color: #aaa;
+        }
+        @media (max-width: 768px) {
+            .sub-hero-content h1 { font-size: 2rem; }
+            .tool-grid { grid-template-columns: 1fr; }
+            .sub-hero { height: 50vh; }
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <nav>
+            <div class="logo">高雄經典景點</div>
+            <ul class="nav-links">
+                <li><a href="../index.html">回首頁</a></li>
+                <li><a href="../index.html#tower">85大樓</a></li>
+                <li><a href="../index.html#lotus">龍虎塔</a></li>
+                <li><a href="../index.html#river">愛河</a></li>
+                <li><a href="../index.html#reflection">學習心得</a></li>
+                <li class="toggle-btn" id="themeToggle">🌙</li>
+            </ul>
+        </nav>
+    </header>
+
+    <section class="sub-hero">
+        <div class="sub-hero-content">
+            <h1>學習心得</h1>
+            <p>從文字編排到音樂創作 · 前沿數位工具的全方位掌握</p>
+            <a href="../index.html" class="back-link">← 返回首頁</a>
+        </div>
+    </section>
+
+    <section class="section-block">
+        <div class="container">
+            <h2>學習歷程</h2>
+            <div class="reflection-content">
+                <p>參與這門課程讓我成功掌握了多項前沿 AI 軟體的運用技巧，從基礎的文字編排、視覺圖片生成到創新的音樂應用，皆能融會貫通。</p>
+                <p>此外，課程更拓寬了我的工具箱。首次接觸 <strong>Obsidian</strong>、<strong>GitHub</strong> 和 <strong>OpenCode</strong> 等專業工具，讓我體驗到高效數位協作與知識結構化的魅力。</p>
+                <p>這些工具精準解決了過往工作流程中的痛點，在未來的職場實務中，我將靈活運用這些技能，優化工作專案並創造更高的工作價值。</p>
+            </div>
+        </div>
+    </section>
+
+    <section class="section-block alt-bg">
+        <div class="container">
+            <h2>工具探索</h2>
+            <div class="tool-grid">
+                <div class="tool-card">
+                    <div class="icon">✍️</div>
+                    <h3>AI 文字編排</h3>
+                    <p>善用 AI 輔助文案撰寫與內容結構化，提升文字生產力</p>
+                </div>
+                <div class="tool-card">
+                    <div class="icon">🎨</div>
+                    <h3>AI 圖片生成</h3>
+                    <p>從 prompt 設計到視覺產出，掌握 AI 繪圖工具的實務應用</p>
+                </div>
+                <div class="tool-card">
+                    <div class="icon">🎵</div>
+                    <h3>AI 音樂創作</h3>
+                    <p>探索 AI 輔助作曲與編曲，開創音樂創作的新可能</p>
+                </div>
+                <div class="tool-card">
+                    <div class="icon">📓</div>
+                    <h3>Obsidian</h3>
+                    <p>雙向連結筆記系統，打造個人化的知識管理資料庫</p>
+                </div>
+                <div class="tool-card">
+                    <div class="icon">🐙</div>
+                    <h3>GitHub</h3>
+                    <p>版本控制與協作平台，實現專業的程式碼管理流程</p>
+                </div>
+                <div class="tool-card">
+                    <div class="icon">⚡</div>
+                    <h3>OpenCode</h3>
+                    <p>AI 輔助程式開發工具，提升軟體工程效率與品質</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="section-block">
+        <div class="container">
+            <h2>未來應用</h2>
+            <div class="reflection-content">
+                <p>這些工具精準解決了過往工作流程中的痛點，在未來的職場實務中，我將靈活運用這些技能，優化工作專案並創造更高的工作價值。</p>
+                <p>透過持續學習與實踐，期待能將 AI 工具與專業領域深度結合，在數位轉型的浪潮中掌握先機，成為具備跨領域能力的現代工作者。</p>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="container">
+            <p>探索高雄 · 台灣南部最美麗的港都城市</p>
+        </div>
+    </footer>
+
+    <script src="../script.js"></script>
+</body>
+</html>

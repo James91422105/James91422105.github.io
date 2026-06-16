@@ -1,0 +1,334 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>蓮池潭·龍虎塔 - 高雄經典景點</title>
+    <link rel="stylesheet" href="../style.css">
+    <style>
+        .sub-hero {
+            height: 60vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+            background: linear-gradient(135deg, #1a1a2e 0%, #16213e 50%, #0f3460 100%);
+            color: #fff;
+            position: relative;
+            overflow: hidden;
+        }
+        .sub-hero::before {
+            content: '';
+            position: absolute;
+            inset: 0;
+            background: radial-gradient(circle at 30% 40%, rgba(231,76,60,0.2) 0%, transparent 50%);
+        }
+        .sub-hero-content {
+            position: relative;
+            z-index: 1;
+            animation: fadeInUp 1s ease;
+        }
+        .sub-hero-content h1 {
+            font-size: 3.5rem;
+            font-weight: 800;
+            margin-bottom: 12px;
+            letter-spacing: 4px;
+        }
+        .sub-hero-content p {
+            font-size: 1.1rem;
+            opacity: 0.8;
+            letter-spacing: 2px;
+        }
+        .back-link {
+            display: inline-block;
+            margin-top: 24px;
+            color: #f39c12;
+            text-decoration: none;
+            font-size: 1rem;
+            letter-spacing: 1px;
+            transition: color 0.2s;
+        }
+        .back-link:hover {
+            color: #e74c3c;
+        }
+        .section-block {
+            padding: 80px 0;
+        }
+        .section-block.alt-bg {
+            background: #f9f9f9;
+        }
+        body.dark .section-block.alt-bg {
+            background: #16213e;
+        }
+        .section-block h2 {
+            font-size: 2rem;
+            margin-bottom: 32px;
+            text-align: center;
+            position: relative;
+        }
+        .section-block h2::after {
+            content: '';
+            display: block;
+            width: 60px;
+            height: 4px;
+            background: linear-gradient(135deg, #e74c3c, #f39c12);
+            margin: 12px auto 0;
+            border-radius: 2px;
+        }
+        .two-col {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 40px;
+            align-items: center;
+        }
+        .two-col img {
+            width: 100%;
+            border-radius: 14px;
+            box-shadow: 0 8px 30px rgba(0,0,0,0.12);
+        }
+        .info-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr 1fr;
+            gap: 24px;
+        }
+        .info-card {
+            background: #fff;
+            padding: 28px;
+            border-radius: 14px;
+            box-shadow: 0 4px 20px rgba(0,0,0,0.06);
+            text-align: center;
+        }
+        body.dark .info-card {
+            background: #1a1a2e;
+        }
+        .info-card .icon {
+            font-size: 2.5rem;
+            margin-bottom: 12px;
+        }
+        .info-card h3 {
+            font-size: 1.1rem;
+            margin-bottom: 10px;
+        }
+        .info-card p {
+            font-size: 0.9rem;
+            color: #888;
+        }
+        body.dark .info-card p {
+            color: #aaa;
+        }
+        .temple-list {
+            list-style: none;
+            padding: 0;
+        }
+        .temple-list li {
+            padding: 14px 0;
+            border-bottom: 1px solid #eee;
+            display: flex;
+            gap: 12px;
+            align-items: flex-start;
+        }
+        .temple-list li:last-child {
+            border-bottom: none;
+        }
+        body.dark .temple-list li {
+            border-bottom-color: #333;
+        }
+        .temple-list .temple-name {
+            font-weight: 700;
+            color: #e74c3c;
+            min-width: 100px;
+        }
+        body.dark .temple-list .temple-name {
+            color: #f39c12;
+        }
+        .ritual-steps {
+            display: grid;
+            grid-template-columns: 1fr 1fr 1fr 1fr;
+            gap: 16px;
+            margin-top: 24px;
+        }
+        .step {
+            background: #fff;
+            padding: 20px;
+            border-radius: 14px;
+            box-shadow: 0 4px 20px rgba(0,0,0,0.06);
+            text-align: center;
+        }
+        body.dark .step {
+            background: #1a1a2e;
+        }
+        .step .step-num {
+            display: inline-block;
+            width: 36px;
+            height: 36px;
+            line-height: 36px;
+            border-radius: 50%;
+            background: linear-gradient(135deg, #e74c3c, #f39c12);
+            color: #fff;
+            font-weight: 700;
+            margin-bottom: 10px;
+        }
+        .step h4 {
+            font-size: 0.95rem;
+            margin-bottom: 6px;
+        }
+        .step p {
+            font-size: 0.85rem;
+            color: #888;
+        }
+        body.dark .step p {
+            color: #aaa;
+        }
+        @media (max-width: 768px) {
+            .sub-hero-content h1 { font-size: 2rem; }
+            .two-col { grid-template-columns: 1fr; }
+            .info-grid { grid-template-columns: 1fr; }
+            .ritual-steps { grid-template-columns: 1fr 1fr; }
+            .sub-hero { height: 50vh; }
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <nav>
+            <div class="logo">高雄經典景點</div>
+            <ul class="nav-links">
+                <li><a href="../index.html">回首頁</a></li>
+                <li><a href="../index.html#tower">85大樓</a></li>
+                <li><a href="../index.html#lotus">龍虎塔</a></li>
+                <li><a href="../index.html#river">愛河</a></li>
+                <li><a href="../index.html#reflection">學習心得</a></li>
+                <li class="toggle-btn" id="themeToggle">🌙</li>
+            </ul>
+        </nav>
+    </header>
+
+    <section class="sub-hero">
+        <div class="sub-hero-content">
+            <h1>蓮池潭 · 龍虎塔</h1>
+            <p>左營舊城區的宗教聖地 · 台灣最具特色的佛塔建築</p>
+            <a href="../index.html" class="back-link">← 返回首頁</a>
+        </div>
+    </section>
+
+    <section class="section-block">
+        <div class="container">
+            <h2>景區簡介</h2>
+            <div class="two-col">
+                <div>
+                    <p>蓮池潭舊稱「蓮花潭」，是高雄市左營區最大的湖泊，面積約42公頃。龍虎塔建於1976年，塔高七層，矗立於潭中的兩座獨立小島上，以九曲橋與岸邊相連。龍虎塔的設計融合了中國傳統風水與佛教文化，是台灣戰後重要的宗教建築代表。</p>
+                    <p>周邊寺廟林立，包含春秋閣、啟明堂、孔廟、北極亭等，形成一個龐大的宗教聚落。半屏山的山影與潭水相映成趣，形成「山在水中、水在山中」的獨特地景。</p>
+                </div>
+                <img src="../image/p002.png" alt="蓮池潭龍虎塔">
+            </div>
+        </div>
+    </section>
+
+    <section class="section-block alt-bg">
+        <div class="container">
+            <h2>入龍喉·出虎口 — 參拜儀式</h2>
+            <p style="text-align:center;margin-bottom:32px;">龍虎塔最獨特的文化體驗，就是遵循「入龍喉、出虎口」的傳統習俗</p>
+            <div class="ritual-steps">
+                <div class="step">
+                    <div class="step-num">1</div>
+                    <h4>由龍口進入</h4>
+                    <p>從龍塔的龍形入口進入，象徵迎接吉祥</p>
+                </div>
+                <div class="step">
+                    <div class="step-num">2</div>
+                    <h4>攀登七層塔</h4>
+                    <p>沿塔內階梯而上，欣賞壁畫與窗外潭景</p>
+                </div>
+                <div class="step">
+                    <div class="step-num">3</div>
+                    <h4>經九曲橋</h4>
+                    <p>透過九曲橋從龍塔走向虎塔，轉運納福</p>
+                </div>
+                <div class="step">
+                    <div class="step-num">4</div>
+                    <h4>由虎口步出</h4>
+                    <p>從虎塔的虎形出口步出，象徵驅災避邪</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="section-block">
+        <div class="container">
+            <h2>旅遊資訊</h2>
+            <div class="info-grid">
+                <div class="info-card">
+                    <div class="icon">🕐</div>
+                    <h3>建議參觀時間</h3>
+                    <p>清晨或傍晚光線最佳，建議安排1.5-2小時環潭散步。</p>
+                </div>
+                <div class="info-card">
+                    <div class="icon">🚇</div>
+                    <h3>交通方式</h3>
+                    <p>捷運紅線「左營站」轉乘公車，或台鐵「左營舊城站」步行10分鐘。</p>
+                </div>
+                <div class="info-card">
+                    <div class="icon">📷</div>
+                    <h3>拍照推薦</h3>
+                    <p>九曲橋上拍攝龍虎塔倒影、半屏山與潭面全景。</p>
+                </div>
+                <div class="info-card">
+                    <div class="icon">🍜</div>
+                    <h3>周邊美食</h3>
+                    <p>左營餛飩湯、牛肉麵、酸菜白肉鍋等在地老字號美食。</p>
+                </div>
+                <div class="info-card">
+                    <div class="icon">🎉</div>
+                    <h3>節慶活動</h3>
+                    <p>元宵燈會、端午龍舟賽、中秋賞月活動等。</p>
+                </div>
+                <div class="info-card">
+                    <div class="icon">🚶</div>
+                    <h3>環潭步道</h3>
+                    <p>全長約3.5公里，平坦好走，適合散步與騎自行車。</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="section-block alt-bg">
+        <div class="container">
+            <h2>周邊廟宇巡禮</h2>
+            <ul class="temple-list">
+                <li><span class="temple-name">春秋閣</span>建於1953年，雙塔造型的佛教閣樓，是蓮池潭最經典的地標之一</li>
+                <li><span class="temple-name">啟明堂</span>主祀關聖帝君，儒道釋三教合一的民間信仰廟宇</li>
+                <li><span class="temple-name">孔廟</span>高雄市立左營孔廟，每年教師節舉行祭孔大典</li>
+                <li><span class="temple-name">北極亭</span>供奉玄天上帝的廟宇，位於潭畔，視野極佳</li>
+                <li><span class="temple-name">慈濟宮</span>蓮池潭畔的媽祖廟，香火鼎盛</li>
+                <li><span class="temple-name">元帝廟</span>北極亭旁的小廟，與北極亭共同守護蓮池潭</li>
+            </ul>
+        </div>
+    </section>
+
+    <section class="section-block">
+        <div class="container">
+            <h2>附近順遊景點</h2>
+            <div class="two-col">
+                <div>
+                    <ul class="transport-list">
+                        <li><strong>左營舊城（鳳山縣舊城）：</strong>台灣一級古蹟，清代古城牆遺跡</li>
+                        <li><strong>半屏山步道：</strong>俯瞰蓮池潭與左營全景的制高點</li>
+                        <li><strong>高雄物產館：</strong>在地農特產品展售與體驗</li>
+                        <li><strong>左營海軍基地：</strong>不定期開放參觀，軍事迷必訪</li>
+                        <li><strong>世運主場館：</strong>2009世運主場地，建築獨特</li>
+                    </ul>
+                </div>
+                <img src="../image/p002.png" alt="蓮池潭周邊">
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="container">
+            <p>探索高雄 · 台灣南部最美麗的港都城市</p>
+        </div>
+    </footer>
+
+    <script src="../script.js"></script>
+</body>
+</html>
